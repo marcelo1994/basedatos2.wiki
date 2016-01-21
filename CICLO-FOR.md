@@ -2,7 +2,7 @@
 
 VEREMOS EL CICLO FOR
 ```SQL
-var s = "JavaScript syntax highlighting";
+var s = "SQL syntax highlighting";
 alert(s);
 ```
 -- Crearemos una tabla muy simple para probar el poder de PL SQL
